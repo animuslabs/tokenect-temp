@@ -23,7 +23,7 @@
     "@prisma/client": "latest",
     "@ton/crypto": "^3.3.0",
     "formidable": "^3.5.1",
-    "h3": "^1.11.1",
+    "h3": "^1.15.9",
     "ton": "^13.9.0"
   },
   "devDependencies": {
